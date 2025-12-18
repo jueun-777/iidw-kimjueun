@@ -1,0 +1,423 @@
+@charset "UTF-8";
+/* 헤더 전체 */
+.header {
+  width: 100%;
+  border-bottom: 1px solid #eee;
+  /* 로고 */
+  /* 가운데 메뉴 */
+  /* 로그인 버튼 */
+}
+.header__inner {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  max-width: 1400px;
+  height: 72px;
+  padding: 0 3.75rem;
+  margin: 0 auto;
+}
+.header__logo {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+.header__menu {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.header__menu a {
+  font-size: 15px;
+  font-weight: 500;
+  color: #000;
+  text-decoration: none;
+}
+.header__login {
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  background: #e0e0e0;
+  border: none;
+  border-radius: 999px;
+}
+
+.header {
+  /* 아이콘 메뉴 */
+}
+.header__menu-icon {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+@media (width <= 1024px) {
+  .header__menu {
+    display: none;
+  }
+  .header__menu-icon {
+    display: block;
+  }
+}
+.header__inner {
+  grid-template-columns: auto 1fr auto auto;
+  -moz-column-gap: 1rem;
+       column-gap: 1rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: clamp(460px, 42vw, 640px);
+  min-height: clamp(320px, 35vw, 420px);
+  padding: clamp(36px, 4vw, 56px);
+  color: #fff;
+  background-color: #2f53dd;
+  border-radius: 24px;
+}
+.card__eyebrow {
+  margin: 0;
+  font-size: clamp(12px, 2vw, 14px);
+  opacity: 0.8;
+}
+.card__title {
+  margin-top: 12px;
+  font-size: clamp(20px, 3vw, 28px);
+  font-weight: 700;
+}
+.card__button {
+  align-self: flex-start;
+  padding: 10px 25px;
+  margin-top: auto;
+  font-size: 16px;
+  color: #fff;
+  cursor: pointer;
+  background: #000;
+  border: none;
+  border-radius: 999px;
+}
+
+.black-box {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
+  max-width: 1440px;
+  min-height: 260px;
+  padding: clamp(32px, 5vw, 56px);
+  margin: 0 auto;
+  margin-bottom: 100px;
+  color: #fff;
+  background-color: #262626;
+  border-radius: 1.5rem;
+}
+
+.black-box__text {
+  margin: 0;
+  margin-bottom: 20px;
+  font-size: clamp(14px, 2.2vw, 18px);
+  line-height: 1.7;
+  text-align: center;
+  opacity: 0.9;
+}
+
+.hero-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 40vh;
+}
+
+.hero-title__text {
+  display: flex;
+  gap: 0.25em;
+  align-items: baseline;
+  justify-content: flex-start;
+  font-size: clamp(64px, 12vw, 200px);
+  font-weight: 800;
+  line-height: 1;
+  text-align: center;
+}
+
+@media (width <= 900px) {
+  .hero-title__text {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+.hero {
+  display: flex;
+  gap: 48px;
+  align-items: stretch;
+}
+
+.hero__image {
+  flex: 1;
+  max-width: 600px;
+  overflow: hidden;
+  border-radius: 32px;
+}
+
+.hero__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+
+/* 반응형: 화면 작아지면 아래로 */
+@media (width <= 900px) {
+  .hero {
+    flex-direction: column;
+  }
+  .hero__image {
+    max-width: 100%;
+    margin-left: 0;
+  }
+}
+/* =========================
+   Step of sleep
+========================= */
+.sleep-step {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* 레이아웃 */
+.sleep-step__layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 6vw, 64px);
+  align-items: start;
+}
+
+/* 왼쪽 : 정사각형 이미지 박스 */
+.sleep-step__image-box {
+  width: 100%;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  background: #000;
+  border-radius: 32px;
+}
+.sleep-step__image-box img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+/* 오른쪽 : 텍스트 */
+.sleep-step__content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sleep-step__title {
+  margin: 0;
+  font-size: clamp(22px, 3vw, 28px);
+  font-weight: 700;
+}
+
+.sleep-step__content p {
+  margin: 0;
+  font-size: clamp(14px, 2vw, 16px);
+  line-height: 1.7;
+  color: #666;
+}
+
+/* More 버튼 → 오른쪽 정렬 */
+.sleep-step__more {
+  place-self: end end;
+  padding: 10px 22px;
+  font-size: 14px;
+  color: #fff;
+  text-decoration: none;
+  background: #000;
+  border-radius: 999px;
+}
+
+/* =========================
+   반응형
+========================= */
+@media (width <= 1024px) {
+  .sleep-step__layout {
+    grid-template-columns: 1fr;
+  }
+  .sleep-step__more {
+    align-self: flex-start;
+  }
+}
+/* =========================
+   실험
+========================= */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.card-container .card-wrapper {
+  display: flex;
+  flex: 1 1 calc(33.333% - 20px);
+  flex-direction: column;
+}
+.card-container .card-wrapper .card {
+  position: relative;
+  width: 100%;
+  padding-top: 100%;
+  overflow: hidden;
+  background-color: #2f53dd;
+  border-radius: 16px;
+}
+.card-container .card-wrapper .card img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.card-container .card-wrapper .card-text {
+  margin-top: 8px;
+}
+.card-container .card-wrapper .card-text .card-title {
+  margin-bottom: 4px;
+  font-size: 18px;
+  font-weight: bold;
+}
+.card-container .card-wrapper .card-text .card-description {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+@media (width <= 900px) {
+  .card-container .card-wrapper {
+    flex: 1 1 100%;
+  }
+}
+.more-button-container {
+  place-self: end end;
+  padding: 10px 22px;
+  margin-top: 40px;
+  font-size: 14px;
+  color: #fff;
+  text-decoration: none;
+  background: #000;
+  border-radius: 999px;
+}
+
+/* =========================
+   방법
+========================= */
+.methods {
+  max-width: 1400px;
+  padding: clamp(40px, 6vw, 80px) 40px;
+  margin: 0 auto;
+}
+
+/* 그리드 */
+.methods__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(24px, 4vw, 48px);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* 카드 하나 */
+.method {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* 원형 이미지 */
+.method__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 160px;
+  aspect-ratio: 1/1;
+  margin-bottom: 30px;
+  overflow: hidden;
+  background: #3a55e6;
+  border-radius: 50%;
+}
+
+.method__icon img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+/* 제목 */
+.method__title {
+  margin: 10px;
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 700;
+}
+
+/* 설명 */
+.method__desc {
+  max-width: 28ch;
+  margin: 0;
+  font-size: clamp(13px, 1.6vw, 15px);
+  line-height: 1.6;
+  color: #444;
+}
+
+/* More 버튼 */
+.methods__footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 50px;
+}
+
+.methods__more {
+  padding: 10px 22px;
+  font-size: 14px;
+  color: #fff;
+  text-decoration: none;
+  background: #000;
+  border-radius: 999px;
+}
+
+/* =========================
+   반응형
+========================= */
+/* 태블릿: 2 x 2 */
+@media (width <= 1024px) {
+  .methods__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+/* 모바일 */
+@media (width <= 600px) {
+  .methods {
+    padding: 40px 20px;
+  }
+  .method__desc {
+    max-width: 100%;
+  }
+}

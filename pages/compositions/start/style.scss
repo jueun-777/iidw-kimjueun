@@ -1,0 +1,140 @@
+@use "../../../styles/global/base";
+@use "../../../styles/compositions/flow";
+@use "../../../styles/compositions/switcher";
+@use "../../../styles/compositions/wrapper";
+
+* 헤더 전체 */ .header {
+  width: 100%;
+  border-bottom: 1px solid #eee;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    max-width: 1400px;
+    height: 72px;
+    padding: 0 3.75rem;
+    margin: 0 auto;
+  }
+
+  /* 로고 */
+  &__logo {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  /* 가운데 메뉴 */
+  &__menu {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+
+    a {
+      font-size: 15px;
+      font-weight: 500;
+      color: #000;
+      text-decoration: none;
+    }
+  }
+
+  /* 로그인 버튼 */
+  &__login {
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    background: #e0e0e0;
+    border: none;
+    border-radius: 999px;
+  }
+}
+
+.header {
+  /* 아이콘 메뉴 */
+  &__menu-icon {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+    background: none;
+    border: none;
+  }
+}
+
+@media (width <= 1024px) {
+  .header {
+    &__menu {
+      display: none; // 텍스트 메뉴 숨김
+    }
+
+    &__menu-icon {
+      display: block; // 아이콘 등장
+    }
+  }
+}
+
+.header__inner {
+  grid-template-columns: auto 1fr auto auto;
+  column-gap: 1rem;
+}
+
+/* 기본 */
+.people {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  max-width: 1100px;
+  padding: 80px 24px;
+  margin: 0 auto; // ← 페이지 좌우 마진
+}
+
+.person {
+  display: flex; // ⭐ 핵심
+  gap: 48px;
+  align-items: flex-start;
+  margin-bottom: 80px;
+}
+
+.person__image {
+  flex-shrink: 0;
+  width: 420px;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 24px;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; // ← 이미지 꽉 차게
+  }
+}
+
+.person__content {
+  max-width: 520px;
+}
+
+.person__name {
+  margin-bottom: 16px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.person__desc {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #333;
+}
+
+@media (width <= 900px) {
+  .person {
+    flex-direction: column; // ← 이미지 위, 텍스트 아래
+    gap: 24px;
+  }
+
+  .person__image {
+    width: 100%;
+  }
+}

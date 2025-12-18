@@ -1,0 +1,15 @@
+@use "../../../styles/global/base";
+@use "../../../styles/compositions";
+@use "../../../styles/utilities";
+
+.wrap {
+  --wrapper-max-width: 60rem;
+  --gutter: 3.75rem;
+
+  background-color: var(--surface-5);
+}
+
+.hero-title {
+  font-size: clamp(3rem, 8vw, 6rem);
+  line-height: 1.1;
+}

@@ -253,8 +253,10 @@
 
 /* More 버튼 → 오른쪽 정렬 */
 .sleep-step__more {
-  place-self: end end; //  아래   //  오른쪽
+  align-self: flex-end; /* 항상 오른쪽 */
   padding: 10px 22px;
+  margin-top: auto; /* 텍스트 아래로 밀기 */
+  margin-top: 30px;
   font-size: 14px;
   color: #fff;
   text-decoration: none;
@@ -269,10 +271,6 @@
 @media (width <= 1024px) {
   .sleep-step__layout {
     grid-template-columns: 1fr; // 이미지 위 / 텍스트 아래
-  }
-
-  .sleep-step__more {
-    align-self: flex-start; // 모바일에서는 자연스럽게
   }
 }
 
